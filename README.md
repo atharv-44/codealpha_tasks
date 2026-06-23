@@ -63,7 +63,7 @@ npm start
 
 ### Environment Variables
 
-Create a `.env` file inside backend:
+Create a `.env` file inside `backend`:
 
 ```env
 MONGO_URI=your_mongodb_connection_string
@@ -74,21 +74,11 @@ JWT_SECRET=your_secret_key
 
 Run the frontend using Live Server.
 
-## Screenshots
-
-Add screenshots of:
-
-* Home Page
-* Product Details Page
-* Shopping Cart
-* Orders Page
-* Login/Register Page
-
 ## Author
 
 Atharv Shirwadkar
 
-Third Year Computer Engineering
+Computer Engineering Student
 
 Don Bosco Institute of Technology, Mumbai
 
