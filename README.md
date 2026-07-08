@@ -1,87 +1,165 @@
-# CodeAlpha Simple E-Commerce Store
+# TechStore – Full Stack E-Commerce Application
 
 ## Overview
 
-A full-stack E-Commerce Store built as part of the CodeAlpha Full Stack Development Internship.
+TechStore is a modern full-stack e-commerce web application developed using HTML, CSS, JavaScript, Node.js, Express.js, and MongoDB. The application allows users to browse products, manage a shopping cart, place orders, and securely authenticate using JWT.
+
+---
 
 ## Features
 
-* User Registration
-* User Login
-* JWT Authentication
-* Product Listing
-* Product Details Page
-* Shopping Cart
-* Order Processing
-* Orders History
-* Product Search
-* Responsive UI
-* MongoDB Atlas Integration
+- User Registration
+- User Login
+- JWT Authentication
+- Product Listing
+- Product Search
+- Product Details Page
+- Shopping Cart
+- Order Placement
+- Order History
+- Responsive User Interface
+- MongoDB Atlas Integration
+- Modern UI with Lucide Icons
+- Dynamic Product Count
+- Logout & Session Management
+
+---
 
 ## Tech Stack
 
 ### Frontend
 
-* HTML
-* CSS
-* JavaScript
+- HTML5
+- CSS3
+- JavaScript (ES6)
 
 ### Backend
 
-* Node.js
-* Express.js
+- Node.js
+- Express.js
 
 ### Database
 
-* MongoDB Atlas
-* Mongoose
+- MongoDB Atlas
+- Mongoose
+
+### Authentication
+
+- JSON Web Token (JWT)
+
+---
 
 ## Project Structure
 
 ```text
-backend/
-frontend/
-README.md
+TechStore/
+│
+├── backend/
+│   ├── config/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── seedProducts.js
+│   └── server.js
+│
+├── frontend/
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── product.html
+│   ├── cart.html
+│   ├── orders.html
+│   └── app.js
+│
+├── .gitignore
+└── README.md
 ```
+
+---
 
 ## Installation
 
-### Clone Repository
+### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/atharv-44/techstore.git
 ```
 
-### Backend Setup
+### 2. Navigate to the Backend
 
 ```bash
 cd backend
-npm install
-npm run seed
-npm start
 ```
 
-### Environment Variables
+### 3. Install Dependencies
 
-Create a `.env` file inside `backend`:
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file inside the `backend` folder.
 
 ```env
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-### Frontend
+### 5. Seed Sample Products
 
-Run the frontend using Live Server.
+```bash
+npm run seed
+```
+
+### 6. Start the Backend Server
+
+```bash
+npm start
+```
+
+### 7. Run the Frontend
+
+Open the `frontend` folder using **VS Code Live Server**.
+
+---
+
+## Screens
+
+- Home Page
+- Product Details
+- Shopping Cart
+- Orders Page
+- Login & Registration
+
+---
+
+## Future Improvements
+
+- Online Payment Integration
+- Wishlist Feature
+- Product Categories
+- Admin Dashboard
+- Product Reviews & Ratings
+- User Profile Management
+- Dark Mode
+- Email Notifications
+
+---
 
 ## Author
 
-Atharv Shirwadkar
+**Atharv Shirwadkar**
 
-Computer Engineering Student
-
+Computer Engineering Student  
 Don Bosco Institute of Technology, Mumbai
 
-## Internship
+GitHub: https://github.com/atharv-44
 
-CodeAlpha Full Stack Development Internship
+---
+
+## License
+
+This project is created for learning, portfolio, and educational purposes.
